@@ -8,7 +8,7 @@ export const lounge = {
   phone: "+49 162 9135461",
   phoneLink: "+491629135461",
   plusCode: "JR3P+VP Stendal",
-  hours: "Täglich 18:00–01:00 Uhr",
+  hours: "Täglich 18:00–02:00 Uhr",
   hoursNote: "Am Wochenende gelegentlich länger geöffnet.",
   delivery: {
     label: "LIEFERSERVICE",

@@ -128,7 +128,7 @@ function Hero() {
       <div className="hero-smoke" aria-hidden="true" />
       <div className="hero-content page-shell">
         <p className="hero-kicker"><span className="live-dot" /> STENDAL · SHISHA-BAR</p>
-        <h1 id="hero-title">STENDAL<br /><em>LOUNGE BAR</em></h1>
+        <h1 id="hero-title">Onkel<br /><em>shisha bar</em></h1>
         <p className="hero-tagline">Your Place. Your Vibe. Your Moment.</p>
         <p className="hero-description">
           Shisha und Getränke vor Ort.
